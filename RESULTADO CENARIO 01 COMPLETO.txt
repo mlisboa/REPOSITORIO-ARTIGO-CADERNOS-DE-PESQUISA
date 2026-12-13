@@ -1,0 +1,61 @@
+=== RESULTADOS ===
+
+NTS (Número Total de Servidores a Serem Atendidos): 5082
+
+Cursos/Ações Selecionados (Xij = 1):
+  1. Direito Público
+  2. Atendimento ao Público
+  3. Ética no Setor Público
+  4. Produtividade_Acompanhamento legislativo
+  5. Gestor Público
+  6. Cooperação Internacional
+  7. Governança e Gestão de Riscos_Planejamento estratégico
+  8. Governança e Gestão de Riscos_Gestão de riscos
+  9. Arquivologia
+  10. Tópicos Específicos de Educação
+  11. Políticas Públicas_Educação em Direitos Humanos
+  12. Políticas Públicas_Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb)
+  13. Políticas Públicas_Índice de Desenvolvimento da Educação Básica (Ideb)
+  14. Políticas Públicas_Regulação e supervisão da educação
+  15. Políticas Públicas_Monitoramento e avaliação de políticas públicas
+  16. Língua Portuguesa
+  17. Línguas Estrangeiras Modernas
+  18. Gestão de Pessoas_Gestão de pessoas
+  19. Logística e Compras Públicas_Gestão de contratos administrativos
+  20. Técnicas, recursos e estrat. para desen.de pessoas_Técnicas, recursos e estratégias para desenvolvimento de pessoas
+  21. Técnicas, recursos e estrat. para desen.de pessoas_Desenho Instrucional
+  22. Transparência, Controle e Participação_Plano de Dados Abertos
+  23. Transparência, Controle e Participação_Auditoria e procedimentos institucionais
+  24. Transparência, Controle e Participação_Lei de Acesso a Informação - LAI
+  25. Transparência, Controle e Participação_Instância de participação social
+  26. Transparência, Controle e Participação_Fundamentos e atividades relacionadas à Ouvidoria Pública
+  27. Transparência, Controle e Participação_Condução de processos administrativos de responsabilização de pessoa jurídica
+  28. Estratégia, Projetos e Processos_Gerenciamento de projetos
+  29. Orçamento e Finanças_Execução Orçamentária e Financeira
+  30. Orçamento e Finanças_Conhecimento sobre Orçamento Público Federal
+  31. Comunicação Institucional
+  32. Gestão da Informação e do Conhecimento_Gestão da informação e do conhecimento
+  33. Gestão da Informação e do Conhecimento_Segurança da Informação
+  34. Análise e Ciência de Dados_Análise de dados nível básico
+  35. Análise e Ciência de Dados_Gestão de Dados
+  36. Orçamento e Finanças_Funcionalidades do Tesouro Gerencial
+  37. Orçamento e Finanças_Sistema de repasse de recursos
+  38. Orçamento e Finanças_Prática de SiafiWeb e Siafi Hod
+  39. Tecnologia da Informação_Design de UX
+  40. Análise e Ciência de Dados_Storytelling e técnicas de apresentação
+  41. Análise e Ciência de Dados_Arquitetura de dados
+  42. Análise e Ciência de Dados_Ciência de Dados
+  43. Análise e Ciência de Dados_Programação: PHP, Java react, HTML
+  44. Análise e Ciência de Dados_Uso de Power Apps
+  45. Governo e Transformação Digital_Letramento e cidadania digital
+  46. Governo e Transformação Digital_Transformação digital e gestão da inovação
+  47. Orçamento e Finanças_Termo de Execução Descentralizada
+  48. Gestão da Informação e do Conhecimento_SEI
+  49. Tecnologia da Informação_Automação de processos
+  50. Tecnologia da Informação_Inteligência Artificial (IA)
+  51. Análise e Ciência de Dados_Sistemas estruturantes do Governo Federal
+  52. Análise e Ciência de Dados_Software de obtenção e tratamento de dados
+  53. Análise e Ciência de Dados_Engenharia de Dados
+  54. Estruturas_Softwares de projetos BIM, QI builder: Elétrico, hidrossanitário, REVIT, ArchiCAD etc.
+
+Valor Estimado dos Cursos/Ações: 978675.61

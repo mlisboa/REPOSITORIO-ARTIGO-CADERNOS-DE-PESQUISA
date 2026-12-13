@@ -1,0 +1,18 @@
+PARA EXECUTAR O COMANDO
+
+python otimizacao_cursos_interativo.py
+
+
+DIGITAR O NOME DO ARQUIVO EXCEL QUE TEM O CENÁRIO DESEJADO
+
+Digite o nome do arquivo com os dados:
+
+
+ESCOLHER A OPÇÃO DE CENÁRIO DESEJADO
+
+Tipos de Cenário
+1-Normalidade
+2-Contigenciamento
+3-Fortalecimento
+
+Digite a opção de cenário:

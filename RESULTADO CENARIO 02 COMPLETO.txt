@@ -1,0 +1,49 @@
+=== RESULTADOS ===
+
+NTS (Número Total de Servidores a Serem Atendidos): 3015
+
+Cursos/Ações Selecionados (Xij = 1):
+  1. Direito Público
+  2. Ética no Setor Público
+  3. Produtividade_Acompanhamento legislativo
+  4. Gestor Público
+  5. Cooperação Internacional
+  6. Governança e Gestão de Riscos_Planejamento estratégico
+  7. Arquivologia
+  8. Políticas Públicas_Educação em Direitos Humanos
+  9. Políticas Públicas_Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb)
+  10. Políticas Públicas_Índice de Desenvolvimento da Educação Básica (Ideb)
+  11. Línguas Estrangeiras Modernas
+  12. Gestão de Pessoas_Gestão de pessoas
+  13. Logística e Compras Públicas_Gestão de contratos administrativos
+  14. Técnicas, recursos e estrat. para desen.de pessoas_Técnicas, recursos e estratégias para desenvolvimento de pessoas
+  15. Técnicas, recursos e estrat. para desen.de pessoas_Desenho Instrucional
+  16. Transparência, Controle e Participação_Plano de Dados Abertos
+  17. Transparência, Controle e Participação_Auditoria e procedimentos institucionais
+  18. Transparência, Controle e Participação_Fundamentos e atividades relacionadas à Ouvidoria Pública
+  19. Transparência, Controle e Participação_Condução de processos administrativos de responsabilização de pessoa jurídica
+  20. Estratégia, Projetos e Processos_Gerenciamento de projetos
+  21. Orçamento e Finanças_Execução Orçamentária e Financeira
+  22. Orçamento e Finanças_Conhecimento sobre Orçamento Público Federal
+  23. Gestão da Informação e do Conhecimento_Gestão da informação e do conhecimento
+  24. Gestão da Informação e do Conhecimento_Segurança da Informação
+  25. Análise e Ciência de Dados_Análise de dados nível básico
+  26. Análise e Ciência de Dados_Gestão de Dados
+  27. Orçamento e Finanças_Funcionalidades do Tesouro Gerencial
+  28. Orçamento e Finanças_Sistema de repasse de recursos
+  29. Orçamento e Finanças_Prática de SiafiWeb e Siafi Hod
+  30. Tecnologia da Informação_Design de UX
+  31. Análise e Ciência de Dados_Storytelling e técnicas de apresentação
+  32. Análise e Ciência de Dados_Arquitetura de dados
+  33. Análise e Ciência de Dados_Ciência de Dados
+  34. Análise e Ciência de Dados_Programação: PHP, Java react, HTML
+  35. Análise e Ciência de Dados_Uso de Power Apps
+  36. Governo e Transformação Digital_Letramento e cidadania digital
+  37. Orçamento e Finanças_Termo de Execução Descentralizada
+  38. Tecnologia da Informação_Automação de processos
+  39. Tecnologia da Informação_Inteligência Artificial (IA)
+  40. Análise e Ciência de Dados_Sistemas estruturantes do Governo Federal
+  41. Análise e Ciência de Dados_Engenharia de Dados
+  42. Estruturas_Softwares de projetos BIM, QI builder: Elétrico, hidrossanitário, REVIT, ArchiCAD etc.
+
+Valor Estimado dos Cursos/Ações: 801839.59
